@@ -1,0 +1,27 @@
+[mgr]
+linemode = "size"
+
+[opener]
+edit = [
+    { run = 'nvim "%*"', block = true, for = "windows" },
+]
+
+[open]
+prepend_rules = [
+    { mime = "text/*", use = "edit" },
+    { url = "*.{json,toml,yaml,yml,xaml,svg,xml,cs,js,ts,tsx,jsx,sln,config,ps1,sql,env.*}", use = "edit" },
+]
+#
+# [[plugin.prepend_fetchers]]
+# id    = "mime" # Remove if Yazi > v26.1.22
+# url   = "local://*"
+# run   = "mime-ext.local"
+# prio  = "high"
+# group = "mime"
+#
+# [[plugin.prepend_fetchers]]
+# id    = "mime" # Remove if Yazi > v26.1.22
+# url   = "remote://*"
+# run   = "mime-ext.remote"
+# prio  = "high"
+# group = "mime"

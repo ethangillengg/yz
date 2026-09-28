@@ -1,0 +1,14 @@
+[[plugin.deps]]
+use = "KKV9/compress"
+rev = "e60e122"
+hash = "619ce2db450b20078501ae037f8697ad"
+
+[[flavor.deps]]
+use = "bennyyip/gruvbox-dark"
+rev = "619fdc5"
+hash = "a2640557497f7bf5ccf0c5349fa9c615"
+
+[[flavor.deps]]
+use = "Sh00Fly/gruvbox-light"
+rev = "607dad3"
+hash = "8b2a726a1395106f7f1aac1619864bac"

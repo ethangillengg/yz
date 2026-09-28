@@ -1,0 +1,10 @@
+[mgr]
+prepend_keymap = [
+	{ on = "<C-e>",  run = [ "shell --block -- nvim -c \":Oil\"" ], desc = "Open nvim file explorer" },
+	{ on = "z",  run = [ "plugin zoxide" ], desc = "Jump to directory via zoxide" },
+	{ on = "Z",  run = [ "plugin fzf" ], desc = "Jump to a file/directory via fzf" },
+	{ on = "<C-p>",  run = [ "plugin fzf" ], desc = "Jump to a file/directory via fzf" },
+	{ on = "<C-f>",  run = [ "plugin fzf" ], desc = "Jump to a file/directory via fzf" },
+	{ on = "e", run  = 'shell -- ya pub extract --list "%h"', desc = "Extract hovered archive" },
+	{ on = "E", run  = 'plugin compress', desc = "Compress to archive" }
+]
